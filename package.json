@@ -1,0 +1,24 @@
+{
+  "name": "answer-sheet-doubt-desk",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build --base ./ --target esnext",
+    "preview": "vite preview --host 127.0.0.1 --port 8765",
+    "serve": "node scripts/static-server.cjs",
+    "verify": "node tests/run-verify.cjs"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "4.4.1",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "vite": "6.3.5"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.2",
+    "@types/react-dom": "19.1.2",
+    "typescript": "5.6.3"
+  }
+}

@@ -1,0 +1,10 @@
+services:
+  answer-sheet-desk:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: answer-sheet-desk:1.0.0
+    container_name: answer-sheet-desk
+    ports:
+      - "8765:80"
+    restart: unless-stopped
